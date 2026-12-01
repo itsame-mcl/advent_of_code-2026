@@ -1,4 +1,4 @@
-# itsame-mcl-advent_of_code-2026
+# advent_of_code-2026
 
 Welcome to the Advent of Code[^aoc] Kotlin project created by [itsame-mcl][github] using the [Advent of Code Kotlin Template][template] delivered by JetBrains.
 
